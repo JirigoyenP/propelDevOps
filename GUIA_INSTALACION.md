@@ -126,9 +126,6 @@ El servidor frontend se ejecutará en: `http://localhost:5173`
 - Confirma las credenciales en el archivo `.env`
 - Asegúrate de que la base de datos `propel_db` exista
 
-### Error de permisos de nodemailer
-- Si usas Gmail, habilita la autenticación de dos factores
-- Genera una contraseña de aplicación específica para nodemailer
 
 ### Puerto ocupado
 - Si el puerto 5000 o 5173 está ocupado, puedes cambiarlos:

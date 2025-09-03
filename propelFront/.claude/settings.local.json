@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Read(c:\\Users\\ADMIN\\Desktop\\Repos\\propel\\propelBack\\src/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

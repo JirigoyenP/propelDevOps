@@ -88,21 +88,6 @@ npm run dev
 ```
 El servidor frontend se ejecutará en: `http://localhost:5173`
 
-### Opción 2: Ejecutar en modo producción
-
-**Backend:**
-```bash
-cd propelBack
-npm run build
-npm start
-```
-
-**Frontend:**
-```bash
-cd propelFront
-npm run build
-npm run preview
-```
 
 ## Scripts Disponibles
 
@@ -120,7 +105,7 @@ npm run preview
 ## Tecnologías Utilizadas
 
 ### Backend
-- **Express.js** - Framework web
+
 - **TypeScript** - Tipado estático
 - **PostgreSQL** - Base de datos
 - **Nodemailer** - Envío de correos electrónicos
@@ -150,16 +135,7 @@ npm run preview
   - Backend: Modifica `PORT` en el archivo `.env`
   - Frontend: Vite asignará automáticamente un puerto disponible
 
-## Desarrollo
-
-Para contribuir al proyecto:
-
-1. Crea una nueva rama para tu funcionalidad
-2. Realiza tus cambios
-3. Ejecuta las pruebas de linting: `npm run lint` (en propelFront)
-4. Confirma que ambos servidores funcionen correctamente
-5. Crea un pull request
 
 ## Contacto
 
-Si tienes problemas con la instalación o ejecución del proyecto, revisa los logs de error en las consolas de ambos servidores para más información detallada.
+Si tienes problemas con la instalación o ejecución del proyecto me puedes escribir al correo, lo mas probable que se complique es la creacion de la db en postgress. Yo la levante en un docker para que no interfiera con mis BD personales. 
